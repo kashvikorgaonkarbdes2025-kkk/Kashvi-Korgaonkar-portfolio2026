@@ -2,6 +2,39 @@
    PORTFOLIO — BASE
 ========================================= */
 
+/* Mobile Responsiveness */
+@media (max-width: 768px) {
+  /* Stack 2-column sections vertically on phones */
+  .about-intro,
+  .skills-grid,
+  .resume-grid,
+  .project-container,
+  .work-layout {
+    display: flex !important;
+    flex-direction: column !important;
+    grid-template-columns: 1fr !important;
+    gap: 24px !important;
+  }
+
+  /* Make images and containers fit screen width cleanly */
+  img {
+    max-width: 100%;
+    height: auto;
+  }
+
+  /* Adjust padding and navigation spacing on small screens */
+  body, section {
+    padding-left: 16px;
+    padding-right: 16px;
+  }
+
+  nav, header {
+    flex-wrap: wrap;
+    gap: 12px;
+    justify-content: center;
+  }
+}
+
 :root {
   --paper: #F6F3EA;
   --green: #9BAD50;
