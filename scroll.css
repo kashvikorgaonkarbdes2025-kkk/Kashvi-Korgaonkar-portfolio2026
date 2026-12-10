@@ -1,0 +1,1156 @@
+/* =========================================
+   PORTFOLIO — BASE
+========================================= */
+
+:root {
+  --paper: #F6F3EA;
+  --green: #9BAD50;
+  --brown: #3E211E;
+  --ink: #393027;
+  --blue: #9DCAEF;
+  --lilac: #EFD6FF;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: "Plus Jakarta Sans", sans-serif;
+}
+
+::selection {
+  background: var(--green);
+  color: var(--brown);
+}
+
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+.section {
+  width: 100%;
+  max-width: 1440px;
+  margin: auto;
+  background: var(--paper);
+}
+
+section[id] {
+  scroll-margin-top: 84px;
+}
+
+
+/* =========================================
+   HEADER
+========================================= */
+
+.site-header {
+  height: 84px;
+  width: 100%;
+  max-width: 1660px;
+  margin: auto;
+  padding: 0 28px;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  background: var(--paper);
+  border: 1px solid var(--green);
+
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.brand-mark {
+  width: 54px;
+  height: 48px;
+  border-radius: 50%;
+  background: var(--blue);
+
+  display: grid;
+  place-items: center;
+
+  color: var(--brown);
+  font: 800 18px "Syne", sans-serif;
+}
+
+.brand-name {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.brand-name strong {
+  font-size: 11.5px;
+  letter-spacing: 0.04em;
+  color: var(--brown);
+}
+
+.brand-name small {
+  font-size: 8.5px;
+  letter-spacing: 0.1em;
+}
+
+.main-nav {
+  display: flex;
+  align-items: center;
+  gap: clamp(20px, 3vw, 48px);
+}
+
+.main-nav a {
+  font: 400 13px "Roboto Serif", serif;
+  transition: color 0.2s ease;
+}
+
+.main-nav a:hover {
+  color: var(--green);
+}
+
+
+/* =========================================
+   HOME
+========================================= */
+
+.hero {
+  min-height: 860px;
+  position: relative;
+  padding: 65px 5.5% 55px;
+  overflow: hidden;
+}
+
+.hero-title {
+  position: relative;
+  z-index: 2;
+}
+
+.hero-title h1 {
+  margin: 0 0 0 -80px;
+  font: 800 clamp(100px, 12.5vw, 175px)/0.9 "Syne", sans-serif;
+  letter-spacing: -0.07em;
+  color: var(--brown);
+}
+
+.hero-title h2 {
+  margin: 0 0 0 75px;
+  font: 800 clamp(92px, 11.5vw, 160px)/0.95 "Syne", sans-serif;
+  letter-spacing: -0.06em;
+  color: transparent;
+  -webkit-text-stroke: 2px var(--brown);
+}
+
+.hero-description {
+  position: absolute;
+  left: 5.5%;
+  bottom: 135px;
+  font: 400 18px/1.55 "Roboto Serif", serif;
+}
+
+.hero-image {
+  position: absolute;
+  width: 390px;
+  height: 370px;
+  right: 7%;
+  top: 355px;
+
+  border: 3px solid var(--green);
+  border-radius: 50%;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.hero-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  object-position: center;
+}
+
+.hero-footer {
+  position: absolute;
+  bottom: 28px;
+  left: 5.5%;
+  right: 5.5%;
+
+  border-top: 1px solid rgba(62, 33, 30, 0.3);
+  padding-top: 16px;
+
+  display: flex;
+  justify-content: space-between;
+
+  font: 11px "Roboto Serif", serif;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+
+/* =========================================
+   ABOUT
+========================================= */
+
+.about {
+  padding: 35px 5.5% 65px;
+}
+
+.eyebrow {
+  text-align: center;
+  font: 13px "Roboto Serif", serif;
+  margin: 0 0 18px;
+}
+
+.green-heading {
+  background: var(--green);
+  color: var(--brown);
+  text-align: center;
+
+  padding: 16px 12px;
+  margin: 0;
+
+  font: 800 clamp(30px, 4vw, 54px) "Syne", sans-serif;
+}
+
+.about-intro {
+  display: grid;
+  grid-template-columns: 40% 60%;
+  align-items: center;
+  gap: 35px;
+
+  padding: 55px 3% 45px;
+}
+
+.about-image {
+  width: 100%;
+  max-width: 400px;
+}
+
+.about-image img {
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+}
+
+.about-text h2 {
+  margin: 0;
+  font: 500 45px "Roboto Serif", serif;
+  color: var(--brown);
+}
+
+.about-text h3 {
+  margin: 3px 0 22px;
+  font: 800 34px "Syne", sans-serif;
+  color: var(--brown);
+}
+
+.about-text p {
+  max-width: 680px;
+  font: 13px/1.75 "Roboto Serif", serif;
+}
+
+
+/* ABOUT INFORMATION */
+
+.about-information {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr 1fr;
+  border-top: 1px solid rgba(62, 33, 30, 0.3);
+}
+
+.info-item {
+  min-height: 150px;
+  padding: 22px 20px;
+  border-right: 1px solid rgba(62, 33, 30, 0.25);
+}
+
+.info-item:nth-child(3n) {
+  border-right: 0;
+}
+
+.info-item:nth-child(n+4) {
+  border-top: 1px solid rgba(62, 33, 30, 0.25);
+}
+
+.info-item h3 {
+  color: var(--brown);
+  font: 500 19px "Roboto Serif", serif;
+  margin: 0 0 12px;
+}
+
+.info-item p,
+.info-item strong {
+  font: 11px/1.7 "Roboto Serif", serif;
+}
+
+.info-item p {
+  margin: 5px 0;
+}
+
+
+/* SOFTWARE ICONS */
+
+.software-icons {
+  display: flex;
+  gap: 18px;
+  flex-wrap: wrap;
+}
+
+.software-icons div {
+  width: 75px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  text-align: center;
+}
+
+.software-icons img {
+  width: 40px;
+  height: 40px;
+  object-fit: contain;
+}
+
+.software-icons span {
+  font-size: 8px;
+}
+
+
+/* ABOUT BUTTONS */
+
+.about-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 45px;
+  padding-top: 32px;
+}
+
+.about-buttons a,
+.contact-buttons a {
+  background: var(--green);
+  color: var(--brown);
+  border-radius: 30px;
+  padding: 13px 27px;
+  font: 12px "Roboto Serif", serif;
+  transition: background 0.2s ease;
+}
+
+.about-buttons a:hover,
+.contact-buttons a:hover {
+  background: var(--blue);
+}
+
+
+/* =========================================
+   MY WORKS & PROJECT CAPSULES
+========================================= */
+
+.works {
+  padding: 35px 5.5% 70px;
+}
+
+.works .eyebrow {
+  margin-bottom: 15px;
+}
+
+.works-heading {
+  font-size: clamp(40px, 5vw, 65px);
+}
+
+
+/* THREE PROJECT CAPSULES (Taller showcase so sticky bar enters after them) */
+
+.project-pills {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 35px;
+  padding: 80px 7% 95px;
+}
+
+.project-pill {
+  position: relative;
+  width: 230px;
+  height: 365px;
+  border-radius: 130px;
+  overflow: hidden;
+
+  background: var(--brown);
+  color: var(--paper);
+
+  display: block;
+  transition: transform 0.25s ease;
+}
+
+.project-pill:hover {
+  transform: translateY(-5px);
+}
+
+.capsule-art {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+.capsule-text {
+  position: absolute;
+  z-index: 2;
+  color: var(--paper);
+  font: 700 20px/1.15 "Roboto Serif", serif;
+  letter-spacing: 0.02em;
+  pointer-events: none;
+}
+
+/* ZINE label on left */
+.capsule-text-zine {
+  left: 13%;
+  top: 48%;
+  transform: translateY(-50%);
+}
+
+/* INSTAGRAM & POSTS split labels */
+.capsule-text-insta {
+  left: 9%;
+  top: 39%;
+}
+
+.capsule-text-posts {
+  right: 12%;
+  top: 63%;
+}
+
+/* POSTER DESIGN label on right */
+.capsule-text-poster {
+  right: 13%;
+  top: 53%;
+  transform: translateY(-50%);
+  text-align: left;
+}
+
+
+/* STICKY CATEGORY NAV */
+
+.works-sticky-scope {
+  position: relative;
+}
+
+.category-nav {
+  position: sticky;
+  top: 84px;
+  z-index: 50;
+
+  margin: 0 -5.5%;
+  padding: 14px 4%;
+
+  background: var(--brown);
+  color: var(--paper);
+
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+}
+
+.category-nav a {
+  font: 12px "Roboto Serif", serif;
+  transition: color 0.2s ease;
+}
+
+.category-nav a:hover {
+  color: var(--blue);
+}
+
+
+/* =========================================
+   PROJECT LAYOUT & VERTICAL TITLES
+========================================= */
+
+.project-layout {
+  display: grid;
+  grid-template-columns: 65px minmax(250px, 0.9fr) minmax(350px, 1.3fr);
+  gap: 25px;
+
+  padding: 75px 0 65px;
+  border-bottom: 1px solid rgba(62, 33, 30, 0.25);
+  scroll-margin-top: 132px;
+}
+
+.project-layout:last-child {
+  border-bottom: 0;
+}
+
+.vertical-title {
+  writing-mode: vertical-rl;
+  transform: rotate(180deg);
+
+  font: 800 50px/1 "Syne", sans-serif;
+  letter-spacing: 0.14em;
+  color: var(--brown);
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  white-space: nowrap;
+  user-select: none;
+}
+
+.project-description h2 {
+  margin: 0 0 16px;
+  font: 700 25px/1.2 "Roboto Serif", serif;
+  color: var(--brown);
+}
+
+.project-description h3 {
+  font: 500 17px "Roboto Serif", serif;
+  margin: 0 0 18px;
+}
+
+.project-description p {
+  font: 11px/1.75 "Roboto Serif", serif;
+  margin: 0 0 14px;
+}
+
+
+/* =========================================
+   ZINE VIEWER
+========================================= */
+
+.zine-viewer {
+  width: 100%;
+  min-width: 0;
+  position: relative;
+}
+
+.zine-viewer input {
+  position: absolute;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.zine-pages {
+  width: 100%;
+  position: relative;
+}
+
+.zine-page {
+  display: none;
+  width: 100%;
+  animation: pageTurn 0.55s ease both;
+}
+
+.zine-page img {
+  width: 100%;
+  height: auto;
+  max-height: 440px;
+  object-fit: contain;
+  object-position: center;
+}
+
+#zine-1:checked ~ .zine-pages .page-1,
+#zine-2:checked ~ .zine-pages .page-2,
+#zine-3:checked ~ .zine-pages .page-3,
+#zine-4:checked ~ .zine-pages .page-4,
+#zine-5:checked ~ .zine-pages .page-5,
+#zine-6:checked ~ .zine-pages .page-6,
+#zine-7:checked ~ .zine-pages .page-7,
+#zine-8:checked ~ .zine-pages .page-8,
+#zine-9:checked ~ .zine-pages .page-9 {
+  display: block;
+}
+
+@keyframes pageTurn {
+  from {
+    opacity: 0;
+    transform: perspective(900px) rotateY(-8deg);
+  }
+  to {
+    opacity: 1;
+    transform: perspective(900px) rotateY(0);
+  }
+}
+
+.page-controls {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  padding-top: 15px;
+  font: 10px "Roboto Serif", serif;
+}
+
+.page-controls label {
+  cursor: pointer;
+  transition: color 0.2s ease;
+}
+
+.page-controls label:hover {
+  color: var(--green);
+}
+
+.control-disabled {
+  opacity: 0.35;
+  user-select: none;
+}
+
+
+/* =========================================
+   INSTAGRAM + POSTER CAROUSELS
+========================================= */
+
+.image-carousel {
+  width: 100%;
+  min-width: 0;
+}
+
+.image-carousel input {
+  position: absolute;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.carousel-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 105px;
+  gap: 15px;
+  align-items: center;
+}
+
+
+/* MAIN IMAGE (Uncropped, full aspect ratio) */
+
+.main-image {
+  min-width: 0;
+  width: 100%;
+  position: relative;
+}
+
+.main-item {
+  display: none;
+  width: 100%;
+  animation: imageSwap 0.45s ease both;
+}
+
+.main-item img {
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+  object-position: center;
+}
+
+/* Keep tall vertical posters scaled to fit within the viewport without cropping */
+.poster-carousel .main-item img {
+  max-height: 520px;
+}
+
+/* Gently scale down Instagram posts so they fit comfortably without cropping */
+.instagram-carousel .main-item img {
+  max-height: 460px;
+}
+
+
+/* Instagram active image */
+
+#insta-1:checked ~ .carousel-layout .insta-main-1,
+#insta-2:checked ~ .carousel-layout .insta-main-2,
+#insta-3:checked ~ .carousel-layout .insta-main-3,
+#insta-4:checked ~ .carousel-layout .insta-main-4 {
+  display: block;
+}
+
+
+/* Poster active image */
+
+#poster-1:checked ~ .carousel-layout .poster-main-1,
+#poster-2:checked ~ .carousel-layout .poster-main-2,
+#poster-3:checked ~ .carousel-layout .poster-main-3,
+#poster-4:checked ~ .carousel-layout .poster-main-4 {
+  display: block;
+}
+
+@keyframes imageSwap {
+  from {
+    opacity: 0.35;
+    transform: scale(0.97);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+
+/* RIGHT SIDE PREVIEWS */
+
+.preview-area {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.preview-set {
+  display: none;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.preview-set label {
+  display: block;
+  width: 100%;
+  cursor: pointer;
+  opacity: 0.75;
+  transition: opacity 0.2s ease, transform 0.2s ease;
+}
+
+.preview-set label:hover {
+  opacity: 1;
+  transform: translateX(-4px);
+}
+
+.preview-set img {
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+}
+
+
+/* Instagram preview groups */
+
+#insta-1:checked ~ .carousel-layout .insta-preview-1,
+#insta-2:checked ~ .carousel-layout .insta-preview-2,
+#insta-3:checked ~ .carousel-layout .insta-preview-3,
+#insta-4:checked ~ .carousel-layout .insta-preview-4 {
+  display: flex;
+}
+
+
+/* Poster preview groups */
+
+#poster-1:checked ~ .carousel-layout .poster-preview-1,
+#poster-2:checked ~ .carousel-layout .poster-preview-2,
+#poster-3:checked ~ .carousel-layout .poster-preview-3,
+#poster-4:checked ~ .carousel-layout .poster-preview-4 {
+  display: flex;
+}
+
+
+/* =========================================
+   LET'S CONNECT
+========================================= */
+
+.contact {
+  padding: 85px 5.5% 35px;
+  text-align: center;
+}
+
+.contact h2 {
+  margin: 45px auto 25px;
+  font: 800 clamp(38px, 6.2vw, 84px)/0.98 "Syne", sans-serif;
+  color: var(--brown);
+  overflow-wrap: break-word;
+}
+
+.contact-description {
+  max-width: 550px;
+  margin: auto;
+  font: 13px/1.7 "Roboto Serif", serif;
+}
+
+.contact-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 55px;
+  margin: 45px 0;
+}
+
+.contact-bottom {
+  border-top: 1px solid rgba(62, 33, 30, 0.3);
+  padding-top: 18px;
+  font: 10px "Roboto Serif", serif;
+  letter-spacing: 0.08em;
+}
+
+
+/* =========================================
+   FOOTER
+========================================= */
+
+.site-footer {
+  width: 100%;
+  max-width: 1440px;
+  margin: auto;
+  padding: 20px 5%;
+
+  display: flex;
+  justify-content: space-around;
+
+  background: var(--brown);
+  color: var(--paper);
+
+  font: 11px "Roboto Serif", serif;
+}
+
+
+/* =========================================
+   RESPONSIVE
+========================================= */
+
+@media (max-width: 1100px) {
+
+  .hero {
+    min-height: 760px;
+  }
+
+  .hero-image {
+    width: 34vw;
+    height: 32vw;
+    right: 5%;
+    top: 310px;
+  }
+
+  .hero-description {
+    bottom: 130px;
+    font-size: 15px;
+  }
+
+}
+
+@media (max-width: 900px) {
+
+  .site-header {
+    height: 74px;
+    padding: 0 4%;
+    gap: 15px;
+  }
+
+  section[id] {
+    scroll-margin-top: 74px;
+  }
+
+  .category-nav {
+    top: 74px;
+  }
+
+  .brand-mark {
+    width: 44px;
+    height: 44px;
+    font-size: 16px;
+  }
+
+  .main-nav {
+    gap: 15px;
+  }
+
+  .main-nav a {
+    font-size: 11px;
+  }
+
+  .project-pill {
+    width: 195px;
+    height: 310px;
+  }
+
+  .capsule-text {
+    font-size: 17px;
+  }
+
+  .project-layout {
+    grid-template-columns: 45px minmax(200px, 0.9fr) minmax(280px, 1.2fr);
+    gap: 15px;
+  }
+
+  .vertical-title {
+    font-size: 35px;
+  }
+
+}
+
+
+@media (max-width: 650px) {
+
+  .site-header {
+    position: relative;
+    height: auto;
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 12px 5%;
+  }
+
+  .brand-mark {
+    width: 40px;
+    height: 40px;
+    font-size: 16px;
+  }
+
+  .main-nav {
+    width: 100%;
+    justify-content: space-between;
+    gap: 8px;
+  }
+
+  .main-nav a {
+    font-size: 9px;
+  }
+
+
+  /* HOME */
+
+  .hero {
+    min-height: 680px;
+    padding: 55px 5% 55px;
+  }
+
+  .hero-title h1 {
+    margin-left: -20px;
+    font-size: 22vw;
+  }
+
+  .hero-title h2 {
+    margin-left: 25px;
+    font-size: 18vw;
+  }
+
+  .hero-image {
+    width: 46vw;
+    height: 44vw;
+    top: 300px;
+    right: 6%;
+  }
+
+  .hero-description {
+    left: 5%;
+    bottom: 125px;
+    font-size: 11px;
+  }
+
+  .hero-footer {
+    left: 5%;
+    right: 5%;
+    font-size: 8px;
+  }
+
+
+  /* ABOUT */
+
+  .about {
+    padding: 25px 5% 40px;
+  }
+
+  .green-heading {
+    font-size: 26px;
+  }
+
+  .about-intro {
+    grid-template-columns: 1fr;
+    gap: 25px;
+    padding: 30px 3%;
+  }
+
+  .about-image {
+    width: 80%;
+    margin: auto;
+  }
+
+  .about-text h2,
+  .about-text h3 {
+    text-align: center;
+  }
+
+  .about-text p {
+    font-size: 11px;
+  }
+
+  .about-information {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .info-item {
+    padding: 14px 10px;
+    min-height: 125px;
+  }
+
+  .info-item:nth-child(3n) {
+    border-right: 1px solid rgba(62, 33, 30, 0.25);
+  }
+
+  .info-item:nth-child(2n) {
+    border-right: 0;
+  }
+
+  .info-item:nth-child(n+3) {
+    border-top: 1px solid rgba(62, 33, 30, 0.25);
+  }
+
+  .info-item h3 {
+    font-size: 15px;
+  }
+
+  .info-item p,
+  .info-item strong {
+    font-size: 9px;
+  }
+
+  .software-icons {
+    gap: 8px;
+  }
+
+  .software-icons div {
+    width: 50px;
+  }
+
+  .software-icons img {
+    width: 30px;
+    height: 30px;
+  }
+
+  .software-icons span {
+    font-size: 6px;
+  }
+
+  .about-buttons {
+    gap: 12px;
+  }
+
+  .about-buttons a {
+    padding: 10px 15px;
+    font-size: 9px;
+  }
+
+
+  /* MY WORKS */
+
+  .works {
+    padding: 25px 5% 40px;
+  }
+
+  .project-pills {
+    gap: 10px;
+    padding: 35px 0;
+  }
+
+  .project-pill {
+    width: 29%;
+    height: auto;
+    aspect-ratio: 210 / 330;
+  }
+
+  .capsule-text {
+    font-size: 10.5px;
+  }
+
+  .category-nav {
+    top: 0;
+    margin: 0 -5.5%;
+    padding: 12px 2%;
+    gap: 8px;
+  }
+
+  .category-nav a {
+    font-size: 8px;
+    text-align: center;
+  }
+
+
+  /* PROJECT SECTIONS */
+
+  .project-layout {
+    grid-template-columns: 28px minmax(0, 1fr);
+    gap: 12px;
+    padding: 45px 0;
+  }
+
+  .vertical-title {
+    grid-row: 1 / span 2;
+    font-size: 25px;
+  }
+
+  .project-description {
+    grid-column: 2;
+  }
+
+  .project-description h2 {
+    font-size: 20px;
+  }
+
+  .project-description p {
+    font-size: 10px;
+  }
+
+  .zine-viewer,
+  .image-carousel {
+    grid-column: 2;
+    margin-top: 25px;
+  }
+
+  .zine-page img {
+    max-height: 280px;
+  }
+
+  .page-controls {
+    font-size: 9px;
+  }
+
+
+  /* INSTAGRAM AND POSTER */
+
+  .carousel-layout {
+    grid-template-columns: minmax(0, 1fr) 65px;
+    gap: 8px;
+  }
+
+  .preview-set {
+    gap: 8px;
+  }
+
+
+  /* CONTACT */
+
+  .contact {
+    padding: 55px 5% 30px;
+  }
+
+  .contact h2 {
+    font-size: 10.5vw;
+  }
+
+  .contact-description {
+    font-size: 10px;
+  }
+
+  .contact-buttons {
+    gap: 12px;
+    margin: 30px 0;
+  }
+
+  .contact-buttons a {
+    padding: 10px 15px;
+    font-size: 9px;
+  }
+
+
+  /* FOOTER */
+
+  .site-footer {
+    font-size: 8px;
+    padding: 16px 3%;
+  }
+
+}
