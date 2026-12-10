@@ -4,6 +4,26 @@
 
 /* Mobile Responsiveness */
 @media (max-width: 768px) {
+  html, body {
+    overflow-x: hidden;
+    max-width: 100%;
+  }
+
+  /* Scale down huge desktop headings so they fit mobile screens without cutting off or breaking mid-word */
+  h1, .hero-title, .portfolio-title {
+    font-size: clamp(2.4rem, 11vw, 4rem) !important;
+    line-height: 1.05 !important;
+    word-break: normal !important;
+    overflow-wrap: normal !important;
+  }
+
+  h2, .contact-heading, .cta-title {
+    font-size: clamp(1.8rem, 7.5vw, 2.8rem) !important;
+    line-height: 1.15 !important;
+    word-break: normal !important;
+    overflow-wrap: normal !important;
+  }
+
   /* Stack 2-column sections vertically on phones */
   .about-intro,
   .skills-grid,
@@ -16,13 +36,11 @@
     gap: 24px !important;
   }
 
-  /* Make images and containers fit screen width cleanly */
   img {
     max-width: 100%;
     height: auto;
   }
 
-  /* Adjust padding and navigation spacing on small screens */
   body, section {
     padding-left: 16px;
     padding-right: 16px;
