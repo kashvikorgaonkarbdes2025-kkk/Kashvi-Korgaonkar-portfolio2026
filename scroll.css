@@ -377,9 +377,6 @@ section[id] {
   font-size: clamp(40px, 5vw, 65px);
 }
 
-
-/* THREE PROJECT CAPSULES (Taller showcase so sticky bar enters after them) */
-
 .project-pills {
   display: flex;
   justify-content: space-between;
@@ -421,14 +418,12 @@ section[id] {
   pointer-events: none;
 }
 
-/* ZINE label on left */
 .capsule-text-zine {
   left: 13%;
   top: 48%;
   transform: translateY(-50%);
 }
 
-/* INSTAGRAM & POSTS split labels */
 .capsule-text-insta {
   left: 9%;
   top: 39%;
@@ -439,7 +434,6 @@ section[id] {
   top: 63%;
 }
 
-/* POSTER DESIGN label on right */
 .capsule-text-poster {
   right: 13%;
   top: 53%;
@@ -634,9 +628,6 @@ section[id] {
   align-items: center;
 }
 
-
-/* MAIN IMAGE (Uncropped, full aspect ratio) */
-
 .main-image {
   min-width: 0;
   width: 100%;
@@ -656,18 +647,13 @@ section[id] {
   object-position: center;
 }
 
-/* Keep tall vertical posters scaled to fit within the viewport without cropping */
 .poster-carousel .main-item img {
   max-height: 520px;
 }
 
-/* Gently scale down Instagram posts so they fit comfortably without cropping */
 .instagram-carousel .main-item img {
   max-height: 460px;
 }
-
-
-/* Instagram active image */
 
 #insta-1:checked ~ .carousel-layout .insta-main-1,
 #insta-2:checked ~ .carousel-layout .insta-main-2,
@@ -675,9 +661,6 @@ section[id] {
 #insta-4:checked ~ .carousel-layout .insta-main-4 {
   display: block;
 }
-
-
-/* Poster active image */
 
 #poster-1:checked ~ .carousel-layout .poster-main-1,
 #poster-2:checked ~ .carousel-layout .poster-main-2,
@@ -696,9 +679,6 @@ section[id] {
     transform: scale(1);
   }
 }
-
-
-/* RIGHT SIDE PREVIEWS */
 
 .preview-area {
   display: flex;
@@ -731,18 +711,12 @@ section[id] {
   object-fit: contain;
 }
 
-
-/* Instagram preview groups */
-
 #insta-1:checked ~ .carousel-layout .insta-preview-1,
 #insta-2:checked ~ .carousel-layout .insta-preview-2,
 #insta-3:checked ~ .carousel-layout .insta-preview-3,
 #insta-4:checked ~ .carousel-layout .insta-preview-4 {
   display: flex;
 }
-
-
-/* Poster preview groups */
 
 #poster-1:checked ~ .carousel-layout .poster-preview-1,
 #poster-2:checked ~ .carousel-layout .poster-preview-2,
@@ -795,7 +769,7 @@ section[id] {
 
 .site-footer {
   width: 100%;
-  max-width: 1440px;
+  max-width: 1660px;
   margin: auto;
   padding: 20px 5%;
 
@@ -808,13 +782,20 @@ section[id] {
   font: 11px "Roboto Serif", serif;
 }
 
+.site-footer a {
+  transition: color 0.2s ease;
+}
+
+.site-footer a:hover {
+  color: var(--green);
+}
+
 
 /* =========================================
    RESPONSIVE
 ========================================= */
 
 @media (max-width: 1100px) {
-
   .hero {
     min-height: 760px;
   }
@@ -830,11 +811,9 @@ section[id] {
     bottom: 130px;
     font-size: 15px;
   }
-
 }
 
 @media (max-width: 900px) {
-
   .site-header {
     height: 74px;
     padding: 0 4%;
@@ -880,12 +859,9 @@ section[id] {
   .vertical-title {
     font-size: 35px;
   }
-
 }
 
-
 @media (max-width: 650px) {
-
   .site-header {
     position: relative;
     height: auto;
@@ -909,9 +885,6 @@ section[id] {
   .main-nav a {
     font-size: 9px;
   }
-
-
-  /* HOME */
 
   .hero {
     min-height: 680px;
@@ -946,9 +919,6 @@ section[id] {
     right: 5%;
     font-size: 8px;
   }
-
-
-  /* ABOUT */
 
   .about {
     padding: 25px 5% 40px;
@@ -1034,9 +1004,6 @@ section[id] {
     font-size: 9px;
   }
 
-
-  /* MY WORKS */
-
   .works {
     padding: 25px 5% 40px;
   }
@@ -1067,9 +1034,6 @@ section[id] {
     font-size: 8px;
     text-align: center;
   }
-
-
-  /* PROJECT SECTIONS */
 
   .project-layout {
     grid-template-columns: 28px minmax(0, 1fr);
@@ -1108,9 +1072,6 @@ section[id] {
     font-size: 9px;
   }
 
-
-  /* INSTAGRAM AND POSTER */
-
   .carousel-layout {
     grid-template-columns: minmax(0, 1fr) 65px;
     gap: 8px;
@@ -1119,9 +1080,6 @@ section[id] {
   .preview-set {
     gap: 8px;
   }
-
-
-  /* CONTACT */
 
   .contact {
     padding: 55px 5% 30px;
@@ -1145,12 +1103,8 @@ section[id] {
     font-size: 9px;
   }
 
-
-  /* FOOTER */
-
   .site-footer {
     font-size: 8px;
     padding: 16px 3%;
   }
-
 }
